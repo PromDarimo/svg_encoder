@@ -1,0 +1,140 @@
+<html>
+  <head>
+    <title>Chankea's URL-encoder for SVG</title>
+    <link rel="stylesheet" href="style.scss">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="header">
+        <h1>Chankea's URL-encoder for SVG</h1>
+      </header>
+
+      <main>
+        <div class="panel">
+
+          <div class="options">
+              Quotes:
+              <label class="options__label">
+                <input
+                  type="radio"
+                  value="single"
+                  name="quotes"
+                  class="options__input visuallyhidden"
+                >
+                <span class="options__text">Single</span>
+              </label>
+
+              <span class="options__middle-word">/</span>
+
+              <label class="options__label">
+                <input
+                  type="radio"
+                  value="double"
+                  name="quotes"
+                  class="options__input visuallyhidden"
+                  checked
+                >
+                <span class="options__text">Double</span>
+              </label>
+          </div>
+
+
+          <dl class="about">
+            <dt class="expander">About Tool</dt>
+
+            <dd class="expanded hidden">
+                <p>We can use SVG in CSS via data URI, but without encoding it works only in Webkit based browsers. If encode SVG using <code>encodeURIComponent()</code> it will work everywhere.</p>
+            </dd>
+          </dl>
+        </div>
+
+        <div class="containers">
+          <div class="container container--left container container--init">
+              <h4>Insert SVG:</h4>
+
+              <button class="button-example">Example</button>
+
+              <textarea
+                name="init"
+                id="init"
+                spellcheck="false"
+                ></textarea>
+          </div>
+
+          <div class="container container--right container container--result">
+            <h4>Take Encoded:</h4>
+
+            <button
+              id="copy-result-button"
+              title="Copy encoded results to clipboard"
+              class="copy-button">Copy</button>
+
+            <textarea
+              name="result"
+              id="result"
+              spellcheck="false"
+            ></textarea>
+
+            <div class="tip">Decode Tip</div>
+          </div>
+        </div>
+
+        <div class="containers">
+          <div class="container container--left container container--result-css">
+            <h4>Ready For CSS:</h4>
+
+            <button
+              id="copy-css-result-button" title="Copy CSS results to clipboard" class="copy-button">Copy</button>
+
+            <textarea
+              name="result-css"
+              id="result-css"
+              spellcheck="false"
+            ></textarea>
+          </div>
+
+          <div class="container container--right container container--demo">
+            <h4>Preview:</h4>
+
+            <div class="contrast-buttons">Background:
+              <button
+                type="button"
+                class="contrast-button contrast-button--white"
+                data-color="white"
+                title="{{white}}">
+                <span class="visuallyhidden">White</span>
+              </button>
+
+              <button
+                type="button"
+                class="contrast-button contrast-button--silver"
+                data-color="silver"
+                title="{{silver}}">
+                <span class="visuallyhidden">Silver</span>
+              </button>
+
+              <button
+                type="button"
+                class="contrast-button contrast-button--black"
+                data-color="black"
+                title="{{black}}">
+                <span class="visuallyhidden">Black</span>
+              </button>
+            </div>
+
+            <div class="demo-wrapper">
+              <div id="demo" class="demo"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <a href="https://github.com/yoksel/url-encoder/">Project On GitHub</a>
+        <a href="https://codepen.io/Chankea">@Chankea</a>
+      </footer>
+
+    </div>
+  </body>
+</html>
+<script src="script.js"></script>
